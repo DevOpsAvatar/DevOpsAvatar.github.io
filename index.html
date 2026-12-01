@@ -170,6 +170,7 @@
               <ul class="chips">
                 <li class="chip">AWS IAM</li>
                 <li class="chip">Kubernetes RBAC</li>
+                <li class="chip">Kubernetes NetworkPolicies</li>
                 <li class="chip learning">Trivy</li>
                 <li class="chip learning">Grype</li>
                 <li class="chip learning">SBOM</li>
@@ -218,6 +219,27 @@
       </div>
       <div class="block-body">
         <ol class="projects">
+          <li class="project">
+            <div class="project-head">
+              <h3>Zero trust networking in Kubernetes</h3>
+              <time datetime="2026-12">Dec 2026</time>
+            </div>
+            <div class="project-body">
+              <p>
+                I used Terraform to deploy a three-tier app (frontend, API, database) across three
+                namespaces in a local Kind cluster, then proved that Kubernetes allows all pod
+                traffic by default: the frontend could reach the database directly. I fixed it with
+                default-deny NetworkPolicies in every namespace, then added allow-list policies for
+                DNS, frontend to API and API to database only. The hardest part was recovering
+                Terraform state after an interrupted apply by importing the existing resources.
+              </p>
+              <ul class="tags" aria-label="Tools">
+                <li>Terraform</li><li>Kubernetes</li><li>Kind</li><li>NetworkPolicies</li><li>RBAC</li><li>kubectl</li>
+              </ul>
+              <a class="more" href="https://github.com/DevOpsAvatar/lab/tree/main/zero-trust-networking-in-kubernetes">Read the write-up<span class="sr"> for Zero trust networking in Kubernetes</span></a>
+            </div>
+          </li>
+
           <li class="project">
             <div class="project-head">
               <h3>VPC with public and private subnets using Terraform</h3>

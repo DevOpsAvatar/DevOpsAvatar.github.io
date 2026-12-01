@@ -115,7 +115,7 @@
                 <li class="chip">AWS IAM</li>
                 <li class="chip">Amazon EKS</li>
                 <li class="chip">Amazon ECR</li>
-                <li class="chip learning">AWS VPC</li>
+                <li class="chip">AWS VPC</li>
               </ul>
             </dd>
           </div>
@@ -124,7 +124,7 @@
             <dd>
               <ul class="chips">
                 <li class="chip">AWS CloudFormation</li>
-                <li class="chip learning">Terraform</li>
+                <li class="chip">Terraform</li>
               </ul>
             </dd>
           </div>
@@ -218,6 +218,27 @@
       </div>
       <div class="block-body">
         <ol class="projects">
+          <li class="project">
+            <div class="project-head">
+              <h3>VPC with public and private subnets using Terraform</h3>
+              <time datetime="2026-12">Dec 2026</time>
+            </div>
+            <div class="project-body">
+              <p>
+                I built a full VPC networking stack as code with Terraform: an internet gateway,
+                a public subnet routed to the internet, a private subnet with no internet route,
+                route tables, network ACLs and a security group allowing HTTP. I previewed the plan
+                before applying it, then ran terraform destroy to remove all 11 resources with one
+                command. I also replaced hardcoded values with variables so the same setup can be
+                reused with different CIDR ranges.
+              </p>
+              <ul class="tags" aria-label="Tools">
+                <li>Terraform</li><li>HCL</li><li>AWS VPC</li><li>Subnets</li><li>Route tables</li><li>Network ACLs</li><li>Security groups</li>
+              </ul>
+              <a class="more" href="https://github.com/DevOpsAvatar/cloud-architecture-projects-AWS-Azure-GCP/tree/main/vpc-with-public-and-private-subnets">Read the write-up<span class="sr"> for VPC with public and private subnets using Terraform</span></a>
+            </div>
+          </li>
+
           <li class="project">
             <div class="project-head">
               <h3>Deploy a backend with Kubernetes</h3>

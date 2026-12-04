@@ -133,6 +133,7 @@
             <dd>
               <ul class="chips">
                 <li class="chip">Docker</li>
+                <li class="chip">Docker Hub</li>
                 <li class="chip">Kubernetes (EKS)</li>
                 <li class="chip">kubectl</li>
                 <li class="chip">eksctl</li>
@@ -148,7 +149,7 @@
                 <li class="chip">Git</li>
                 <li class="chip">GitHub</li>
                 <li class="chip learning">Jenkins</li>
-                <li class="chip learning">GitHub Actions</li>
+                <li class="chip">GitHub Actions</li>
                 <li class="chip learning">Argo CD</li>
               </ul>
             </dd>
@@ -219,6 +220,26 @@
       </div>
       <div class="block-body">
         <ol class="projects">
+          <li class="project">
+            <div class="project-head">
+              <h3>CI/CD pipeline with GitHub Actions</h3>
+              <time datetime="2026-12">Dec 2026</time>
+            </div>
+            <div class="project-body">
+              <p>
+                I built an automated pipeline for a Node.js Express API. On every push, a test job
+                runs the Jest and supertest tests, and only if they pass does a second job build a
+                multi-stage Docker image with layer caching and push it to Docker Hub. Pull requests
+                are tested but never published. The hardest part was fixing a Git submodule issue
+                with the workflow folder and debugging YAML syntax and action versions.
+              </p>
+              <ul class="tags" aria-label="Tools">
+                <li>GitHub Actions</li><li>Docker</li><li>Docker Hub</li><li>Node.js</li><li>Jest</li><li>YAML</li>
+              </ul>
+              <a class="more" href="https://github.com/DevOpsAvatar/hello-cicd">Read the write-up<span class="sr"> for CI/CD pipeline with GitHub Actions</span></a>
+            </div>
+          </li>
+
           <li class="project">
             <div class="project-head">
               <h3>Zero trust networking in Kubernetes</h3>
